@@ -1,6 +1,6 @@
 <!-- Profile Image and Greeting -->
 <div align="center">
-  <h1>नमस्ते 🙏 I'm Sandesh Acharya</h1>
+  <h1>नमस्ते 🙏 I'm PRATIK ARYAL</h1>
   <p><em>Passionate Frontend Developer | Content Creator | Based in Nepal 🇳🇵</em></p>
 </div>
 
